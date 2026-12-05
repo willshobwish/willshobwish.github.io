@@ -10,6 +10,7 @@ import { SectionHeading } from '../section-heading/section-heading';
     <section class="shell section-space">
       <app-section-heading
         eyebrow="Ensino"
+        [headingLevel]="1"
         title="Minicursos e materiais"
         description="Aulas e recursos abertos que preparei para a comunidade acadêmica."
       />

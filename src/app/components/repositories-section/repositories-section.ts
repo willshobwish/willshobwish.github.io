@@ -11,6 +11,7 @@ import { SectionHeading } from '../section-heading/section-heading';
       <div class="shell">
         <app-section-heading
           eyebrow="Projetos"
+          [headingLevel]="1"
           title="Código aberto"
           description="Repositórios selecionados pelo uso, colaboração e relevância entre os projetos que mantenho."
           linkLabel="Todos os repositórios"

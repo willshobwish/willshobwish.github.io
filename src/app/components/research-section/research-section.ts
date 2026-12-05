@@ -10,11 +10,12 @@ import { SectionHeading } from '../section-heading/section-heading';
     <section class="shell section-space">
       <app-section-heading
         eyebrow="Pesquisa"
+        [headingLevel]="1"
         title="Iniciação científica"
-        description="Trabalhos apresentados no Congresso de Iniciação Científica da FCT Unesp, orientados por Danilo Medeiros Eler."
+        description="Apresentações do Congresso de Iniciação Científica da Unesp na FCT Presidente Prudente. Cada registro traz a referência em ABNT, APA, Vancouver ou BibTeX."
       />
-      <div class="mt-11 divide-y divide-line border-y border-line">
-        @for (project of projects; track project.year) {
+      <div class="mt-11 border-t border-line">
+        @for (project of projects; track project.id) {
           <app-research-card [project]="project" />
         }
       </div>

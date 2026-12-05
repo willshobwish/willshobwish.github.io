@@ -4,9 +4,13 @@ export interface ExternalLink {
 }
 
 export interface ResearchProject {
+  id: string;
   year: string;
   title: string;
   summary: string;
+  authors: string[];
+  event: string;
+  bibtex: string;
   tags: string[];
   source: string;
 }
@@ -28,18 +32,38 @@ export interface Resource {
 
 export const researchProjects: ResearchProject[] = [
   {
+    id: 'aumento-de-dados-2024',
     year: '2024',
-    title: 'Aumento de dados para redes neurais convolucionais',
+    title: 'O impacto do uso de técnicas de aumento de dados para o treinamento de redes neurais convolucionais na precisão de classificação de imagens',
     summary: 'Investigação do impacto de técnicas de aumento de dados no treinamento de CNNs e na precisão da classificação de imagens.',
+    authors: ['Willian Yoshio Murayama', 'Danilo Medeiros Eler'],
+    event: 'XXXVI Congresso de Iniciação Científica da Unesp · FCT Presidente Prudente',
+    bibtex: `@unpublished{murayama2024aumentodados,
+  author = {Murayama, Willian Yoshio and Eler, Danilo Medeiros},
+  title = {O impacto do uso de técnicas de aumento de dados para o treinamento de redes neurais convolucionais na precisão de classificação de imagens},
+  year = {2024},
+  note = {Trabalho apresentado no XXXVI Congresso de Iniciação Científica da Unesp, FCT Presidente Prudente},
+  url = {https://www.fct.unesp.br/Home/Pesquisa/congriniciacaocientifica/cronograma-de-apresentacoes.pdf}
+}`,
     tags: ['Visão computacional', 'CNN', 'Data augmentation'],
-    source: 'https://www.fct.unesp.br/Home/Pesquisa/congriniciacaocientifica/cronograma-de-apresentacoes.pdf',
+    source: 'https://www.fct.unesp.br/Home/Pesquisa/congriniciacaocientifica/cronograma-de-apresentacoes.pdf#page=26',
   },
   {
+    id: 'pre-processamento-2023',
     year: '2023',
-    title: 'Pré-processamento de imagens e classificação',
+    title: 'Análise do impacto do pré-processamento de imagens no resultado da classificação realizada por redes neurais convolucionais',
     summary: 'Estudo de como o pré-processamento de imagens influencia os resultados de classificação obtidos com redes neurais convolucionais.',
+    authors: ['Willian Yoshio Murayama', 'Danilo Medeiros Eler'],
+    event: 'XXXV Congresso de Iniciação Científica da Unesp · FCT Presidente Prudente',
+    bibtex: `@unpublished{murayama2023preprocessamento,
+  author = {Murayama, Willian Yoshio and Eler, Danilo Medeiros},
+  title = {Análise do impacto do pré-processamento de imagens no resultado da classificação realizada por redes neurais convolucionais},
+  year = {2023},
+  note = {Trabalho apresentado no XXXV Congresso de Iniciação Científica da Unesp, FCT Presidente Prudente},
+  url = {https://www.fct.unesp.br/Home/Pesquisa/congriniciacaocientifica/eventos.fct.unesp.br_organizador_trabalhocientifico__impressaoapresentacaodetrabalhos_.pdf}
+}`,
     tags: ['Processamento de imagens', 'Aprendizado de máquina'],
-    source: 'https://www.fct.unesp.br/Home/Pesquisa/congriniciacaocientifica/eventos.fct.unesp.br_organizador_trabalhocientifico__impressaoapresentacaodetrabalhos_.pdf',
+    source: 'https://www.fct.unesp.br/Home/Pesquisa/congriniciacaocientifica/eventos.fct.unesp.br_organizador_trabalhocientifico__impressaoapresentacaodetrabalhos_.pdf#page=6',
   },
 ];
 

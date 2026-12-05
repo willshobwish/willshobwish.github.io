@@ -1,36 +1,46 @@
-import { DeferBlockBehavior, DeferBlockState, TestBed } from '@angular/core/testing';
+import { TestBed } from '@angular/core/testing';
+import { provideRouter, Router } from '@angular/router';
 import { App } from './app';
+import { routes } from './app.routes';
 
 describe('App', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [App],
-      deferBlockBehavior: DeferBlockBehavior.Manual,
-    })
-      .compileComponents();
+      providers: [provideRouter(routes)],
+    }).compileComponents();
   });
 
-  it('should create the app', () => {
+  it('renders the home page', async () => {
     const fixture = TestBed.createComponent(App);
-    const app = fixture.componentInstance;
-    expect(app).toBeTruthy();
-  });
-
-  it('should render the portfolio and its main sections', async () => {
-    const fixture = TestBed.createComponent(App);
-    const deferredSections = await fixture.getDeferBlocks();
-    expect(deferredSections).toHaveLength(3);
-    for (const section of deferredSections) {
-      await section.render(DeferBlockState.Complete);
-    }
+    fixture.detectChanges();
+    await TestBed.inject(Router).navigateByUrl('/');
     await fixture.whenStable();
-    const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Willian Murayama');
-    expect(compiled.querySelector('#pesquisa')?.textContent).toContain('Iniciação científica');
-    expect(compiled.querySelector('#projetos')?.textContent).toContain('Modelos de trabalho em LaTeX');
-    expect(compiled.querySelector('#materiais')?.textContent).toContain('Introdução à impressão 3D');
-    expect(compiled.querySelectorAll('app-research-card')).toHaveLength(2);
-    expect(compiled.querySelectorAll('app-repository-card')).toHaveLength(3);
-    expect(compiled.querySelectorAll('app-resource-card')).toHaveLength(3);
+    fixture.detectChanges();
+
+    const page = fixture.nativeElement as HTMLElement;
+    expect(page.querySelector('h1')?.textContent).toContain('Willian Murayama');
+    expect(page.textContent).toContain('Explore o portfólio');
+    expect(page.querySelectorAll('.page-link-row')).toHaveLength(3);
+  });
+
+  it('loads academic works and minicourses on their own routes', async () => {
+    const fixture = TestBed.createComponent(App);
+    fixture.detectChanges();
+    const router = TestBed.inject(Router);
+
+    await router.navigateByUrl('/trabalhos');
+    await fixture.whenStable();
+    fixture.detectChanges();
+    let page = fixture.nativeElement as HTMLElement;
+    expect(page.querySelectorAll('app-research-card')).toHaveLength(2);
+    expect(page.textContent).toContain('Citar trabalho');
+
+    await router.navigateByUrl('/minicursos');
+    await fixture.whenStable();
+    fixture.detectChanges();
+    page = fixture.nativeElement as HTMLElement;
+    expect(page.querySelectorAll('app-resource-card')).toHaveLength(3);
+    expect(page.textContent).toContain('Introdução à impressão 3D');
   });
 });

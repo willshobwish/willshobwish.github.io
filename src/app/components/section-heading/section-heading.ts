@@ -6,7 +6,11 @@ import { Component, input } from '@angular/core';
     <div class="section-heading">
       <div>
         <p class="section-kicker">{{ eyebrow() }}</p>
-        <h2 class="section-title mt-4">{{ title() }}</h2>
+        @if (headingLevel() === 1) {
+          <h1 class="section-title mt-4">{{ title() }}</h1>
+        } @else {
+          <h2 class="section-title mt-4">{{ title() }}</h2>
+        }
       </div>
       <div class="section-intro">
         <p>{{ description() }}</p>
@@ -23,6 +27,7 @@ export class SectionHeading {
   readonly eyebrow = input.required<string>();
   readonly title = input.required<string>();
   readonly description = input.required<string>();
+  readonly headingLevel = input<1 | 2>(2);
   readonly linkLabel = input<string>();
   readonly linkUrl = input<string>();
 }
