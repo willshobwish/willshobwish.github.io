@@ -1,7 +1,8 @@
 import { Routes } from '@angular/router';
+import { HomePage } from './pages/home-page/home-page';
 
 export const routes: Routes = [
-  { path: '', loadComponent: () => import('./pages/home-page/home-page').then((module) => module.HomePage), pathMatch: 'full' },
+  { path: '', component: HomePage, pathMatch: 'full' },
   { path: 'trabalhos', loadComponent: () => import('./components/research-section/research-section').then((module) => module.ResearchSection) },
   { path: 'projetos', loadComponent: () => import('./components/repositories-section/repositories-section').then((module) => module.RepositoriesSection) },
   { path: 'minicursos', loadComponent: () => import('./components/resources-section/resources-section').then((module) => module.ResourcesSection) },
