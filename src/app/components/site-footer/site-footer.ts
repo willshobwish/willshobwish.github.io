@@ -11,7 +11,7 @@ import { RouterLink } from '@angular/router';
         <a routerLink="/licencas">Licenças</a>
         <a href="https://github.com/willshobwish" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         <a href="https://orcid.org/0009-0001-4683-2342" target="_blank" rel="noopener noreferrer">ORCID ↗</a>
-        <a href="http://lattes.cnpq.br/9842591217218865" target="_blank" rel="noopener noreferrer">Lattes ↗</a>
+        <a href="https://lattes.cnpq.br/9842591217218865" target="_blank" rel="noopener noreferrer">Lattes ↗</a>
       </div>
     </footer>
   `,

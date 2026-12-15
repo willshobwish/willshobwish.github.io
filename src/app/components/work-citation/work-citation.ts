@@ -33,13 +33,12 @@ type CitationFormat = BibliographyStyle | 'bibtex';
           <div class="bibliography-output" [innerHTML]="html()"></div>
         }
       </div>
-      <p class="tool-footnote mt-4">
-        Esta entrada descreve uma apresentação registrada no cronograma do evento.
-        @if (format() === 'abnt') { Confira o estilo exigido pela sua instituição. }
-        @if (format() !== 'bibtex') {
+      @if (format() !== 'bibtex') {
+        <p class="tool-footnote mt-4">
+          @if (format() === 'abnt') { Confira o estilo exigido pela sua instituição. }
           Estilo CSL do projeto <a href="https://citationstyles.org/" target="_blank" rel="noopener noreferrer">Citation Style Language</a>.
-        }
-      </p>
+        </p>
+      }
     </div>
   `,
 })
@@ -86,7 +85,10 @@ export class WorkCitation implements OnInit {
     this.loading.set(true);
     try {
       const { formatBibliography } = await import('../../tools/bibliography-engine');
-      const result = await formatBibliography(this.project().bibtex, this.format() as BibliographyStyle);
+      const project = this.project();
+      const result = await formatBibliography(project.bibtex, this.format() as BibliographyStyle, {
+        presentation: !project.proceedings,
+      });
       if (revision !== this.revision) return;
       this.html.set(result.html);
       this.text.set(result.text);

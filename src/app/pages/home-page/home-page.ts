@@ -32,7 +32,7 @@ import { SectionHeading } from '../../components/section-heading/section-heading
 })
 export class HomePage {
   readonly pages = [
-    { path: '/trabalhos', title: 'Trabalhos acadêmicos', description: 'Iniciação científica e referências para citação' },
+    { path: '/trabalhos', title: 'Trabalhos acadêmicos', description: 'Publicações e apresentações em congressos' },
     { path: '/projetos', title: 'Projetos', description: 'Repositórios de código aberto em destaque' },
     { path: '/minicursos', title: 'Minicursos e materiais', description: 'Aulas e recursos para a comunidade acadêmica' },
   ];

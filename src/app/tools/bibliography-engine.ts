@@ -33,7 +33,11 @@ async function registerAbntStyle(): Promise<void> {
   return abntReady;
 }
 
-export async function formatBibliography(input: string, style: BibliographyStyle): Promise<BibliographyResult> {
+export async function formatBibliography(
+  input: string,
+  style: BibliographyStyle,
+  { presentation = false }: { presentation?: boolean } = {},
+): Promise<BibliographyResult> {
   if (!input.trim()) throw new Error('Cole ao menos uma entrada BibTeX.');
   if (input.length > 50_000) throw new Error('O arquivo BibTeX é grande demais para esta prévia.');
   if (!/^\s*@/m.test(input)) throw new Error('O conteúdo precisa ter entradas BibTeX iniciadas por @.');
@@ -41,6 +45,12 @@ export async function formatBibliography(input: string, style: BibliographyStyle
 
   const cite = new Cite(input);
   if (cite.data.length === 0) throw new Error('Nenhuma entrada BibTeX foi encontrada.');
+  if (presentation) {
+    for (const entry of cite.data) {
+      entry.type = 'speech';
+      entry.genre = style === 'abnt' ? 'Apresentação em congresso' : 'Conference presentation';
+    }
+  }
 
   const options = { style, lang: style === 'abnt' ? 'pt-BR' : 'en-US' };
   return {

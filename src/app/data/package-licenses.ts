@@ -11,37 +11,37 @@ export interface PackageLicense {
 export const packageLicenses: PackageLicense[] = [
   {
     "name": "@angular/common",
-    "version": "22.2.3",
+    "version": "22.3.3",
     "license": "MIT",
     "group": "runtime"
   },
   {
     "name": "@angular/compiler",
-    "version": "22.2.3",
+    "version": "22.3.3",
     "license": "MIT",
     "group": "runtime"
   },
   {
     "name": "@angular/core",
-    "version": "22.2.3",
+    "version": "22.3.3",
     "license": "MIT",
     "group": "runtime"
   },
   {
     "name": "@angular/forms",
-    "version": "22.2.3",
+    "version": "22.3.3",
     "license": "MIT",
     "group": "runtime"
   },
   {
     "name": "@angular/platform-browser",
-    "version": "22.2.3",
+    "version": "22.3.3",
     "license": "MIT",
     "group": "runtime"
   },
   {
     "name": "@angular/router",
-    "version": "22.2.3",
+    "version": "22.3.3",
     "license": "MIT",
     "group": "runtime"
   },
@@ -77,31 +77,31 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "tslib",
-    "version": "2.8.1",
+    "version": "2.9.1",
     "license": "0BSD",
     "group": "runtime"
   },
   {
     "name": "@angular/build",
-    "version": "22.2.4",
+    "version": "22.3.1",
     "license": "MIT",
     "group": "development"
   },
   {
     "name": "@angular/cli",
-    "version": "22.2.4",
+    "version": "22.3.1",
     "license": "MIT",
     "group": "development"
   },
   {
     "name": "@angular/compiler-cli",
-    "version": "22.2.3",
+    "version": "22.3.3",
     "license": "MIT",
     "group": "development"
   },
   {
     "name": "@tailwindcss/postcss",
-    "version": "4.3.3",
+    "version": "4.3.5",
     "license": "MIT",
     "group": "development"
   },
@@ -113,19 +113,19 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "postcss",
-    "version": "8.5.31",
+    "version": "8.5.35",
     "license": "MIT",
     "group": "development"
   },
   {
     "name": "prettier",
-    "version": "3.9.10",
+    "version": "3.10.3",
     "license": "MIT",
     "group": "development"
   },
   {
     "name": "tailwindcss",
-    "version": "4.3.3",
+    "version": "4.3.5",
     "license": "MIT",
     "group": "development"
   },
@@ -137,7 +137,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "vitest",
-    "version": "5.0.5",
+    "version": "5.1.2",
     "license": "MIT",
     "group": "development"
   },
@@ -155,133 +155,127 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "@angular-devkit/architect",
-    "version": "0.2202.4",
+    "version": "0.2203.1",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@angular-devkit/core",
-    "version": "22.2.4",
+    "version": "22.3.1",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@angular-devkit/schematics",
-    "version": "22.2.4",
+    "version": "22.3.1",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@asamuzakjp/css-color",
-    "version": "7.1.9",
+    "version": "7.2.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@asamuzakjp/dom-selector",
-    "version": "10.0.5",
+    "version": "10.0.9",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@babel/code-frame",
-    "version": "8.0.6",
+    "version": "8.1.8",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@babel/compat-data",
-    "version": "8.0.5",
+    "version": "8.1.7",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@babel/core",
-    "version": "8.0.1",
-    "license": "MIT",
-    "group": "transitive"
-  },
-  {
-    "name": "@babel/core",
-    "version": "8.0.5",
+    "version": "8.1.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@babel/generator",
-    "version": "8.0.6",
+    "version": "8.1.8",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@babel/helper-compilation-targets",
-    "version": "8.0.7",
+    "version": "8.1.5",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@babel/helper-globals",
-    "version": "8.0.6",
+    "version": "8.1.7",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@babel/helper-string-parser",
-    "version": "8.0.8",
+    "version": "8.1.8",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@babel/helper-validator-identifier",
-    "version": "8.0.6",
+    "version": "8.1.8",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@babel/helper-validator-option",
-    "version": "8.0.0",
+    "version": "8.1.5",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@babel/helpers",
-    "version": "8.0.8",
+    "version": "8.1.8",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@babel/parser",
-    "version": "8.0.8",
+    "version": "8.1.8",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@babel/template",
-    "version": "8.0.0",
+    "version": "8.1.5",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@babel/traverse",
-    "version": "8.0.7",
+    "version": "8.1.8",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@babel/types",
-    "version": "8.0.8",
+    "version": "8.1.8",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@bramus/specificity",
-    "version": "2.4.3",
+    "version": "2.4.6",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@bufbuild/protobuf",
-    "version": "2.16.0",
+    "version": "2.17.0",
     "license": "(Apache-2.0 AND BSD-3-Clause)",
     "group": "transitive"
   },
@@ -299,37 +293,85 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "@csstools/color-helpers",
-    "version": "6.1.2",
+    "version": "6.1.3",
     "license": "MIT-0",
     "group": "transitive"
   },
   {
     "name": "@csstools/css-calc",
-    "version": "3.4.3",
+    "version": "3.4.4",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@csstools/css-color-parser",
-    "version": "4.2.6",
+    "version": "4.2.8",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@csstools/css-parser-algorithms",
-    "version": "4.0.2",
+    "version": "4.0.3",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@csstools/css-syntax-patches-for-csstree",
-    "version": "1.1.15",
+    "version": "1.1.17",
     "license": "MIT-0",
     "group": "transitive"
   },
   {
     "name": "@csstools/css-tokenizer",
-    "version": "4.0.2",
+    "version": "4.0.3",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@emnapi/core",
+    "version": "1.11.3",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@emnapi/core",
+    "version": "2.0.0-alpha.6",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@emnapi/core",
+    "version": "2.0.0-beta.2",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@emnapi/runtime",
+    "version": "1.11.3",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@emnapi/runtime",
+    "version": "2.0.0-alpha.6",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@emnapi/runtime",
+    "version": "2.0.0-beta.2",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@emnapi/wasi-threads",
+    "version": "1.2.3",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@emnapi/wasi-threads",
+    "version": "2.2.0",
     "license": "MIT",
     "group": "transitive"
   },
@@ -503,103 +545,103 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "@inquirer/ansi",
-    "version": "2.0.9",
+    "version": "2.1.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@inquirer/checkbox",
-    "version": "5.2.7",
+    "version": "5.3.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@inquirer/confirm",
-    "version": "6.3.2",
+    "version": "6.4.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@inquirer/core",
-    "version": "12.0.5",
+    "version": "12.1.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@inquirer/editor",
-    "version": "5.3.5",
+    "version": "5.5.1",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@inquirer/expand",
-    "version": "5.1.7",
+    "version": "5.2.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@inquirer/external-editor",
-    "version": "3.0.6",
+    "version": "3.1.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@inquirer/figures",
-    "version": "2.0.9",
+    "version": "2.1.1",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@inquirer/input",
-    "version": "5.1.8",
+    "version": "5.2.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@inquirer/number",
-    "version": "4.2.5",
+    "version": "4.3.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@inquirer/password",
-    "version": "5.2.4",
+    "version": "5.3.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@inquirer/prompts",
-    "version": "8.7.2",
+    "version": "8.8.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@inquirer/rawlist",
-    "version": "5.3.7",
+    "version": "5.4.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@inquirer/search",
-    "version": "4.3.5",
+    "version": "4.4.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@inquirer/select",
-    "version": "5.2.7",
+    "version": "5.3.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@inquirer/type",
-    "version": "4.1.1",
+    "version": "4.3.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@inquirer/type",
-    "version": "4.2.0",
+    "version": "4.3.2",
     "license": "MIT",
     "group": "transitive"
   },
@@ -623,7 +665,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "@jridgewell/resolve-uri",
-    "version": "3.1.2",
+    "version": "3.1.3",
     "license": "MIT",
     "group": "transitive"
   },
@@ -641,97 +683,97 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "@listr2/prompt-adapter-inquirer",
-    "version": "4.2.7",
+    "version": "4.3.4",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@lmdb/lmdb-darwin-arm64",
-    "version": "3.5.6",
+    "version": "3.5.9",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@lmdb/lmdb-darwin-x64",
-    "version": "3.5.6",
+    "version": "3.5.9",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@lmdb/lmdb-linux-arm",
-    "version": "3.5.6",
+    "version": "3.5.9",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@lmdb/lmdb-linux-arm64",
-    "version": "3.5.6",
+    "version": "3.5.9",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@lmdb/lmdb-linux-x64",
-    "version": "3.5.6",
+    "version": "3.5.9",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@lmdb/lmdb-win32-arm64",
-    "version": "3.5.6",
+    "version": "3.5.9",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@lmdb/lmdb-win32-x64",
-    "version": "3.5.6",
+    "version": "3.5.9",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@modelcontextprotocol/core",
-    "version": "2.3.1",
+    "version": "2.4.0",
     "license": "Apache-2.0",
     "group": "transitive"
   },
   {
     "name": "@modelcontextprotocol/server",
-    "version": "2.3.1",
+    "version": "2.4.0",
     "license": "Apache-2.0",
     "group": "transitive"
   },
   {
     "name": "@msgpackr-extract/msgpackr-extract-darwin-arm64",
-    "version": "3.0.4",
+    "version": "3.0.7",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@msgpackr-extract/msgpackr-extract-darwin-x64",
-    "version": "3.0.4",
+    "version": "3.0.7",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@msgpackr-extract/msgpackr-extract-linux-arm",
-    "version": "3.0.4",
+    "version": "3.0.7",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@msgpackr-extract/msgpackr-extract-linux-arm64",
-    "version": "3.0.4",
+    "version": "3.0.7",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@msgpackr-extract/msgpackr-extract-linux-x64",
-    "version": "3.0.4",
+    "version": "3.0.7",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@msgpackr-extract/msgpackr-extract-win32-x64",
-    "version": "3.0.4",
+    "version": "3.0.7",
     "license": "MIT",
     "group": "transitive"
   },
@@ -844,134 +886,164 @@ export const packageLicenses: PackageLicense[] = [
     "group": "transitive"
   },
   {
+    "name": "@napi-rs/wasm-runtime",
+    "version": "1.2.2",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@napi-rs/wasm-runtime",
+    "version": "1.2.6",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@napi-rs/wasm-runtime",
+    "version": "1.2.7",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
     "name": "@oxc-parser/binding-android-arm-eabi",
-    "version": "0.150.0",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-parser/binding-android-arm64",
-    "version": "0.150.0",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-parser/binding-darwin-arm64",
-    "version": "0.150.0",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-parser/binding-darwin-x64",
-    "version": "0.150.0",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-parser/binding-freebsd-x64",
-    "version": "0.150.0",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-parser/binding-linux-arm-gnueabihf",
-    "version": "0.150.0",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-parser/binding-linux-arm-musleabihf",
-    "version": "0.150.0",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-parser/binding-linux-arm64-gnu",
-    "version": "0.150.0",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-parser/binding-linux-arm64-musl",
-    "version": "0.150.0",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-parser/binding-linux-ppc64-gnu",
-    "version": "0.150.0",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-parser/binding-linux-riscv64-gnu",
-    "version": "0.150.0",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-parser/binding-linux-riscv64-musl",
-    "version": "0.150.0",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-parser/binding-linux-s390x-gnu",
-    "version": "0.150.0",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-parser/binding-linux-x64-gnu",
-    "version": "0.150.0",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-parser/binding-linux-x64-musl",
-    "version": "0.150.0",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-parser/binding-openharmony-arm64",
-    "version": "0.150.0",
+    "version": "0.158.0",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@oxc-parser/binding-wasm32-wasi",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-parser/binding-win32-arm64-msvc",
-    "version": "0.150.0",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-parser/binding-win32-ia32-msvc",
-    "version": "0.150.0",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-parser/binding-win32-x64-msvc",
-    "version": "0.150.0",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-project/types",
-    "version": "0.149.0",
+    "version": "0.156.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-project/types",
-    "version": "0.150.0",
+    "version": "0.157.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@oxc-project/types",
-    "version": "0.155.0",
+    "version": "0.158.0",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@oxc-project/types",
+    "version": "0.162.0",
     "license": "MIT",
     "group": "transitive"
   },
@@ -1055,103 +1127,301 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "@rolldown/binding-android-arm-eabi",
-    "version": "1.2.8",
+    "version": "1.2.19",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-android-arm-eabi",
+    "version": "1.3.1",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-android-arm-eabi",
+    "version": "1.5.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@rolldown/binding-android-arm64",
-    "version": "1.2.8",
+    "version": "1.2.19",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-android-arm64",
+    "version": "1.3.1",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-android-arm64",
+    "version": "1.5.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@rolldown/binding-darwin-arm64",
-    "version": "1.2.8",
+    "version": "1.2.19",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-darwin-arm64",
+    "version": "1.3.1",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-darwin-arm64",
+    "version": "1.5.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@rolldown/binding-darwin-x64",
-    "version": "1.2.8",
+    "version": "1.2.19",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-darwin-x64",
+    "version": "1.3.1",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-darwin-x64",
+    "version": "1.5.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@rolldown/binding-freebsd-x64",
-    "version": "1.2.8",
+    "version": "1.2.19",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-freebsd-x64",
+    "version": "1.3.1",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-freebsd-x64",
+    "version": "1.5.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@rolldown/binding-linux-arm-gnueabihf",
-    "version": "1.2.8",
+    "version": "1.2.19",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-linux-arm-gnueabihf",
+    "version": "1.3.1",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-linux-arm-gnueabihf",
+    "version": "1.5.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@rolldown/binding-linux-arm64-gnu",
-    "version": "1.2.8",
+    "version": "1.2.19",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-linux-arm64-gnu",
+    "version": "1.3.1",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-linux-arm64-gnu",
+    "version": "1.5.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@rolldown/binding-linux-arm64-musl",
-    "version": "1.2.8",
+    "version": "1.2.19",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-linux-arm64-musl",
+    "version": "1.3.1",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-linux-arm64-musl",
+    "version": "1.5.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@rolldown/binding-linux-ppc64-gnu",
-    "version": "1.2.8",
+    "version": "1.2.19",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-linux-ppc64-gnu",
+    "version": "1.3.1",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-linux-ppc64-gnu",
+    "version": "1.5.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@rolldown/binding-linux-s390x-gnu",
-    "version": "1.2.8",
+    "version": "1.2.19",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-linux-s390x-gnu",
+    "version": "1.3.1",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-linux-s390x-gnu",
+    "version": "1.5.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@rolldown/binding-linux-x64-gnu",
-    "version": "1.2.8",
+    "version": "1.2.19",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-linux-x64-gnu",
+    "version": "1.3.1",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-linux-x64-gnu",
+    "version": "1.5.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@rolldown/binding-linux-x64-musl",
-    "version": "1.2.8",
+    "version": "1.2.19",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-linux-x64-musl",
+    "version": "1.3.1",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-linux-x64-musl",
+    "version": "1.5.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@rolldown/binding-openharmony-arm64",
-    "version": "1.2.8",
+    "version": "1.2.19",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-openharmony-arm64",
+    "version": "1.3.1",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-openharmony-arm64",
+    "version": "1.5.0",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-wasm32-wasi",
+    "version": "1.2.19",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-wasm32-wasi",
+    "version": "1.3.1",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-wasm32-wasi",
+    "version": "1.5.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@rolldown/binding-win32-arm64-msvc",
-    "version": "1.2.8",
+    "version": "1.2.19",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-win32-arm64-msvc",
+    "version": "1.3.1",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-win32-arm64-msvc",
+    "version": "1.5.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@rolldown/binding-win32-x64-msvc",
-    "version": "1.2.8",
+    "version": "1.2.19",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-win32-x64-msvc",
+    "version": "1.3.1",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@rolldown/binding-win32-x64-msvc",
+    "version": "1.5.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@rolldown/pluginutils",
-    "version": "1.0.1",
+    "version": "1.1.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@schematics/angular",
-    "version": "22.2.4",
+    "version": "22.3.1",
     "license": "MIT",
     "group": "transitive"
   },
@@ -1163,85 +1433,97 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "@tailwindcss/node",
-    "version": "4.3.3",
+    "version": "4.3.5",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@tailwindcss/oxide",
-    "version": "4.3.3",
+    "version": "4.3.5",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@tailwindcss/oxide-android-arm64",
-    "version": "4.3.3",
+    "version": "4.3.5",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@tailwindcss/oxide-darwin-arm64",
-    "version": "4.3.3",
+    "version": "4.3.5",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@tailwindcss/oxide-darwin-x64",
-    "version": "4.3.3",
+    "version": "4.3.5",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@tailwindcss/oxide-freebsd-x64",
-    "version": "4.3.3",
+    "version": "4.3.5",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@tailwindcss/oxide-linux-arm-gnueabihf",
-    "version": "4.3.3",
+    "version": "4.3.5",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@tailwindcss/oxide-linux-arm64-gnu",
-    "version": "4.3.3",
+    "version": "4.3.5",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@tailwindcss/oxide-linux-arm64-musl",
-    "version": "4.3.3",
+    "version": "4.3.5",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@tailwindcss/oxide-linux-x64-gnu",
-    "version": "4.3.3",
+    "version": "4.3.5",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@tailwindcss/oxide-linux-x64-musl",
-    "version": "4.3.3",
+    "version": "4.3.5",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@tailwindcss/oxide-wasm32-wasi",
-    "version": "4.3.3",
+    "version": "4.3.5",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@tailwindcss/oxide-win32-arm64-msvc",
-    "version": "4.3.3",
+    "version": "4.3.5",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@tailwindcss/oxide-win32-x64-msvc",
-    "version": "4.3.3",
+    "version": "4.3.5",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@tybys/wasm-util",
+    "version": "0.10.3",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@tybys/wasm-util",
+    "version": "0.10.5",
     "license": "MIT",
     "group": "transitive"
   },
@@ -1259,7 +1541,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "@types/estree",
-    "version": "1.0.9",
+    "version": "1.0.11",
     "license": "MIT",
     "group": "transitive"
   },
@@ -1271,7 +1553,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "@types/jsesc",
-    "version": "2.5.1",
+    "version": "3.0.3",
     "license": "MIT",
     "group": "transitive"
   },
@@ -1283,13 +1565,49 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "@vitest/mocker",
-    "version": "5.0.5",
+    "version": "5.1.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "@vitest/spy",
-    "version": "5.0.5",
+    "version": "5.1.2",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@yuku-toolchain/darwin-arm64",
+    "version": "0.27.0",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@yuku-toolchain/darwin-x64",
+    "version": "0.27.0",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@yuku-toolchain/linux-arm64",
+    "version": "0.27.0",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@yuku-toolchain/linux-x64",
+    "version": "0.27.0",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@yuku-toolchain/win32-arm64",
+    "version": "0.27.0",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "@yuku-toolchain/win32-x64",
+    "version": "0.27.0",
     "license": "MIT",
     "group": "transitive"
   },
@@ -1319,13 +1637,19 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "ansi-regex",
-    "version": "6.4.0",
+    "version": "6.6.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "ansi-styles",
     "version": "6.2.3",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "ansi-styles",
+    "version": "7.0.0",
     "license": "MIT",
     "group": "transitive"
   },
@@ -1337,13 +1661,13 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "baseline-browser-mapping",
-    "version": "2.11.32",
+    "version": "2.11.44",
     "license": "Apache-2.0",
     "group": "transitive"
   },
   {
     "name": "beasties",
-    "version": "0.5.4",
+    "version": "0.5.5",
     "license": "Apache-2.0",
     "group": "transitive"
   },
@@ -1361,7 +1685,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "browserslist",
-    "version": "4.29.4",
+    "version": "4.29.6",
     "license": "MIT",
     "group": "transitive"
   },
@@ -1373,7 +1697,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "caniuse-lite",
-    "version": "1.0.30001819",
+    "version": "1.0.30001834",
     "license": "CC-BY-4.0",
     "group": "transitive"
   },
@@ -1385,7 +1709,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "chalk",
-    "version": "5.6.2",
+    "version": "6.0.1",
     "license": "MIT",
     "group": "transitive"
   },
@@ -1402,8 +1726,14 @@ export const packageLicenses: PackageLicense[] = [
     "group": "transitive"
   },
   {
+    "name": "chokidar",
+    "version": "6.0.0",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
     "name": "citeproc",
-    "version": "2.4.63",
+    "version": "2.5.0",
     "license": "CPAL-1.0 OR AGPL-1.0",
     "group": "transitive"
   },
@@ -1421,7 +1751,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "cli-truncate",
-    "version": "6.1.1",
+    "version": "6.2.0",
     "license": "MIT",
     "group": "transitive"
   },
@@ -1445,7 +1775,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "commander",
-    "version": "15.0.0",
+    "version": "15.1.0",
     "license": "MIT",
     "group": "transitive"
   },
@@ -1475,7 +1805,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "css-what",
-    "version": "8.0.0",
+    "version": "8.1.0",
     "license": "BSD-2-Clause",
     "group": "transitive"
   },
@@ -1505,7 +1835,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "dom-serializer",
-    "version": "3.1.1",
+    "version": "3.2.0",
     "license": "MIT",
     "group": "transitive"
   },
@@ -1523,13 +1853,19 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "domutils",
-    "version": "4.0.2",
+    "version": "4.1.2",
     "license": "BSD-2-Clause",
     "group": "transitive"
   },
   {
+    "name": "dts-resolver",
+    "version": "3.0.0",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
     "name": "electron-to-chromium",
-    "version": "1.5.464",
+    "version": "1.5.507",
     "license": "ISC",
     "group": "transitive"
   },
@@ -1547,13 +1883,19 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "enhanced-resolve",
-    "version": "5.26.0",
+    "version": "5.27.3",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "entities",
     "version": "8.1.0",
+    "license": "BSD-2-Clause",
+    "group": "transitive"
+  },
+  {
+    "name": "entities",
+    "version": "9.0.0",
     "license": "BSD-2-Clause",
     "group": "transitive"
   },
@@ -1619,7 +1961,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "fast-wrap-ansi",
-    "version": "0.2.2",
+    "version": "0.2.4",
     "license": "MIT",
     "group": "transitive"
   },
@@ -1660,9 +2002,15 @@ export const packageLicenses: PackageLicense[] = [
     "group": "transitive"
   },
   {
+    "name": "get-tsconfig",
+    "version": "5.0.0-beta.6",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
     "name": "graceful-fs",
-    "version": "4.2.11",
-    "license": "ISC",
+    "version": "4.2.12",
+    "license": "BlueOak-1.0.0",
     "group": "transitive"
   },
   {
@@ -1703,7 +2051,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "immutable",
-    "version": "5.1.9",
+    "version": "5.2.1",
     "license": "MIT",
     "group": "transitive"
   },
@@ -1757,7 +2105,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "js-tokens",
-    "version": "10.0.0",
+    "version": "10.0.3",
     "license": "MIT",
     "group": "transitive"
   },
@@ -1787,19 +2135,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "lightningcss",
-    "version": "1.32.0",
-    "license": "MPL-2.0",
-    "group": "transitive"
-  },
-  {
-    "name": "lightningcss",
     "version": "1.33.0",
-    "license": "MPL-2.0",
-    "group": "transitive"
-  },
-  {
-    "name": "lightningcss-android-arm64",
-    "version": "1.32.0",
     "license": "MPL-2.0",
     "group": "transitive"
   },
@@ -1811,19 +2147,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "lightningcss-darwin-arm64",
-    "version": "1.32.0",
-    "license": "MPL-2.0",
-    "group": "transitive"
-  },
-  {
-    "name": "lightningcss-darwin-arm64",
     "version": "1.33.0",
-    "license": "MPL-2.0",
-    "group": "transitive"
-  },
-  {
-    "name": "lightningcss-darwin-x64",
-    "version": "1.32.0",
     "license": "MPL-2.0",
     "group": "transitive"
   },
@@ -1835,19 +2159,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "lightningcss-freebsd-x64",
-    "version": "1.32.0",
-    "license": "MPL-2.0",
-    "group": "transitive"
-  },
-  {
-    "name": "lightningcss-freebsd-x64",
     "version": "1.33.0",
-    "license": "MPL-2.0",
-    "group": "transitive"
-  },
-  {
-    "name": "lightningcss-linux-arm-gnueabihf",
-    "version": "1.32.0",
     "license": "MPL-2.0",
     "group": "transitive"
   },
@@ -1859,19 +2171,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "lightningcss-linux-arm64-gnu",
-    "version": "1.32.0",
-    "license": "MPL-2.0",
-    "group": "transitive"
-  },
-  {
-    "name": "lightningcss-linux-arm64-gnu",
     "version": "1.33.0",
-    "license": "MPL-2.0",
-    "group": "transitive"
-  },
-  {
-    "name": "lightningcss-linux-arm64-musl",
-    "version": "1.32.0",
     "license": "MPL-2.0",
     "group": "transitive"
   },
@@ -1883,19 +2183,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "lightningcss-linux-x64-gnu",
-    "version": "1.32.0",
-    "license": "MPL-2.0",
-    "group": "transitive"
-  },
-  {
-    "name": "lightningcss-linux-x64-gnu",
     "version": "1.33.0",
-    "license": "MPL-2.0",
-    "group": "transitive"
-  },
-  {
-    "name": "lightningcss-linux-x64-musl",
-    "version": "1.32.0",
     "license": "MPL-2.0",
     "group": "transitive"
   },
@@ -1907,19 +2195,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "lightningcss-win32-arm64-msvc",
-    "version": "1.32.0",
-    "license": "MPL-2.0",
-    "group": "transitive"
-  },
-  {
-    "name": "lightningcss-win32-arm64-msvc",
     "version": "1.33.0",
-    "license": "MPL-2.0",
-    "group": "transitive"
-  },
-  {
-    "name": "lightningcss-win32-x64-msvc",
-    "version": "1.32.0",
     "license": "MPL-2.0",
     "group": "transitive"
   },
@@ -1931,13 +2207,13 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "listr2",
-    "version": "11.1.0",
+    "version": "11.4.1",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "lmdb",
-    "version": "3.5.6",
+    "version": "3.5.9",
     "license": "MIT",
     "group": "transitive"
   },
@@ -1955,25 +2231,13 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "lru-cache",
-    "version": "11.5.3",
+    "version": "11.6.0",
     "license": "BlueOak-1.0.0",
     "group": "transitive"
   },
   {
     "name": "magic-string",
-    "version": "0.30.21",
-    "license": "MIT",
-    "group": "transitive"
-  },
-  {
-    "name": "magic-string",
-    "version": "1.4.1",
-    "license": "MIT",
-    "group": "transitive"
-  },
-  {
-    "name": "magic-string",
-    "version": "1.4.3",
+    "version": "1.4.5",
     "license": "MIT",
     "group": "transitive"
   },
@@ -2015,7 +2279,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "msgpackr-extract",
-    "version": "3.0.4",
+    "version": "3.0.7",
     "license": "MIT",
     "group": "transitive"
   },
@@ -2028,6 +2292,12 @@ export const packageLicenses: PackageLicense[] = [
   {
     "name": "nanoid",
     "version": "3.3.20",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "napi-windows-process-start-time",
+    "version": "0.1.0",
     "license": "MIT",
     "group": "transitive"
   },
@@ -2051,7 +2321,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "node-releases",
-    "version": "2.0.60",
+    "version": "2.0.69",
     "license": "MIT",
     "group": "transitive"
   },
@@ -2069,12 +2339,6 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "obug",
-    "version": "2.2.1",
-    "license": "MIT",
-    "group": "transitive"
-  },
-  {
-    "name": "obug",
     "version": "3.0.0",
     "license": "MIT",
     "group": "transitive"
@@ -2087,7 +2351,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "ora",
-    "version": "9.4.1",
+    "version": "10.0.0",
     "license": "MIT",
     "group": "transitive"
   },
@@ -2099,25 +2363,25 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "oxc-parser",
-    "version": "0.150.0",
+    "version": "0.158.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "parse5",
-    "version": "8.0.1",
+    "version": "8.1.1",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "parse5-html-rewriting-stream",
-    "version": "8.0.1",
+    "version": "8.1.1",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "parse5-sax-parser",
-    "version": "8.0.0",
+    "version": "8.0.1",
     "license": "MIT",
     "group": "transitive"
   },
@@ -2188,6 +2452,12 @@ export const packageLicenses: PackageLicense[] = [
     "group": "transitive"
   },
   {
+    "name": "resolve-pkg-maps",
+    "version": "1.0.0",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
     "name": "restore-cursor",
     "version": "5.1.0",
     "license": "MIT",
@@ -2195,13 +2465,25 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "rolldown",
-    "version": "1.2.15",
+    "version": "1.2.19",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "rolldown",
-    "version": "1.2.8",
+    "version": "1.3.1",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "rolldown",
+    "version": "1.5.0",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
+    "name": "rolldown-plugin-dts",
+    "version": "0.30.1",
     "license": "MIT",
     "group": "transitive"
   },
@@ -2213,121 +2495,121 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "sass",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "sass-embedded",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "sass-embedded-all-unknown",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "sass-embedded-android-arm",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "sass-embedded-android-arm64",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "sass-embedded-android-riscv64",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "sass-embedded-android-x64",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "sass-embedded-darwin-arm64",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "sass-embedded-darwin-x64",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "sass-embedded-linux-arm",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "sass-embedded-linux-arm64",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "sass-embedded-linux-musl-arm",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "sass-embedded-linux-musl-arm64",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "sass-embedded-linux-musl-riscv64",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "sass-embedded-linux-musl-x64",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "sass-embedded-linux-riscv64",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "sass-embedded-linux-x64",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "sass-embedded-unknown-all",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "sass-embedded-win32-arm64",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "sass-embedded-win32-x64",
-    "version": "1.104.1",
+    "version": "1.108.2",
     "license": "MIT",
     "group": "transitive"
   },
@@ -2339,7 +2621,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "semver",
-    "version": "7.8.5",
+    "version": "7.8.6",
     "license": "ISC",
     "group": "transitive"
   },
@@ -2347,6 +2629,12 @@ export const packageLicenses: PackageLicense[] = [
     "name": "signal-exit",
     "version": "4.1.0",
     "license": "ISC",
+    "group": "transitive"
+  },
+  {
+    "name": "slice-ansi",
+    "version": "10.0.1",
+    "license": "MIT",
     "group": "transitive"
   },
   {
@@ -2369,7 +2657,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "source-map-js",
-    "version": "1.2.2",
+    "version": "1.3.0",
     "license": "BSD-3-Clause",
     "group": "transitive"
   },
@@ -2417,7 +2705,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "sync-child-process",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "license": "MIT",
     "group": "transitive"
   },
@@ -2435,19 +2723,19 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "tapable",
-    "version": "2.3.3",
+    "version": "2.3.6",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "tinybench",
-    "version": "6.2.2",
+    "version": "6.2.5",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "tinyexec",
-    "version": "1.3.1",
+    "version": "1.5.1",
     "license": "MIT",
     "group": "transitive"
   },
@@ -2459,19 +2747,19 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "tldts",
-    "version": "7.4.19",
+    "version": "7.6.8",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "tldts-core",
-    "version": "7.4.19",
+    "version": "7.6.8",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "tough-cookie",
-    "version": "6.0.2",
+    "version": "6.1.1",
     "license": "BSD-3-Clause",
     "group": "transitive"
   },
@@ -2482,14 +2770,20 @@ export const packageLicenses: PackageLicense[] = [
     "group": "transitive"
   },
   {
+    "name": "tslib",
+    "version": "2.8.1",
+    "license": "0BSD",
+    "group": "transitive"
+  },
+  {
     "name": "undici",
-    "version": "8.12.3",
+    "version": "8.14.1",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "update-browserslist-db",
-    "version": "1.3.4",
+    "version": "1.4.0",
     "license": "MIT",
     "group": "transitive"
   },
@@ -2507,25 +2801,19 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "verkit",
-    "version": "0.3.2",
-    "license": "MIT",
-    "group": "transitive"
-  },
-  {
-    "name": "verkit",
     "version": "0.5.0",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "vite",
-    "version": "8.3.0",
+    "version": "8.3.8",
     "license": "MIT",
     "group": "transitive"
   },
   {
     "name": "vite",
-    "version": "8.3.5",
+    "version": "8.4.4",
     "license": "MIT",
     "group": "transitive"
   },
@@ -2537,7 +2825,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "weak-lru-cache",
-    "version": "1.2.2",
+    "version": "1.2.3",
     "license": "MIT",
     "group": "transitive"
   },
@@ -2555,7 +2843,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "whatwg-url",
-    "version": "17.3.0",
+    "version": "17.3.2",
     "license": "MIT",
     "group": "transitive"
   },
@@ -2603,7 +2891,7 @@ export const packageLicenses: PackageLicense[] = [
   },
   {
     "name": "yargs",
-    "version": "18.1.0",
+    "version": "18.2.0",
     "license": "MIT",
     "group": "transitive"
   },
@@ -2620,8 +2908,14 @@ export const packageLicenses: PackageLicense[] = [
     "group": "transitive"
   },
   {
+    "name": "yuku",
+    "version": "0.27.0",
+    "license": "MIT",
+    "group": "transitive"
+  },
+  {
     "name": "zod",
-    "version": "4.6.6",
+    "version": "4.6.7",
     "license": "MIT",
     "group": "transitive"
   }

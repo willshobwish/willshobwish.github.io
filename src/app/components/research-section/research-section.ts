@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { researchProjects } from '../../data/portfolio-content';
+import { researchGroups } from '../../data/portfolio-content';
 import { ResearchCard } from '../research-card/research-card';
 import { SectionHeading } from '../section-heading/section-heading';
 
@@ -11,17 +11,22 @@ import { SectionHeading } from '../section-heading/section-heading';
       <app-section-heading
         eyebrow="Pesquisa"
         [headingLevel]="1"
-        title="Iniciação científica"
-        description="Apresentações do Congresso de Iniciação Científica da Unesp na FCT Presidente Prudente. Cada registro traz a referência em ABNT, APA, Vancouver ou BibTeX."
+        title="Produção bibliográfica"
+        description="Publicações e apresentações em congressos registradas no Currículo Lattes, com referências em ABNT, APA, Vancouver e BibTeX."
       />
-      <div class="mt-11 border-t border-line">
-        @for (project of projects; track project.id) {
-          <app-research-card [project]="project" />
-        }
-      </div>
+      @for (group of groups; track group.title) {
+        <section class="mt-11">
+          <h2 class="text-2xl font-semibold tracking-tight text-ink md:text-3xl">{{ group.title }}</h2>
+          <div class="mt-4 border-t border-line">
+            @for (project of group.projects; track project.id) {
+              <app-research-card [project]="project" />
+            }
+          </div>
+        </section>
+      }
     </section>
   `,
 })
 export class ResearchSection {
-  readonly projects = researchProjects;
+  readonly groups = researchGroups;
 }

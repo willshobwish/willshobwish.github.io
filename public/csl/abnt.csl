@@ -240,20 +240,42 @@ autores, exceto em arquivos do tipo 'artigo de jornal, artigo de revista, artigo
       </else>
     </choose>
   </macro>
+  <macro name="event-name">
+    <choose>
+      <if variable="event-title">
+        <text variable="event-title"/>
+      </if>
+      <else>
+        <text variable="event"/>
+      </else>
+    </choose>
+  </macro>
   <!--A macro 'event' sera utilizada em arquivos do tipo Evento/Conferencia. Ela e responsavel por mostrar o nome da conferencia, que tera formatacao
 em caixa alta. Utiliza-se antes do nome da conferencia a expressao "In". Segundo a regra da ABNT ela deve ser em fonte normal-->
   <macro name="event">
     <choose>
-      <if variable="event">
+      <if variable="event-title event" match="any">
         <choose>
           <if variable="genre" match="none">
-            <text variable="event" text-case="uppercase" suffix=". "/>
+            <group delimiter=", " suffix=". ">
+              <choose>
+                <if variable="event-title">
+                  <text variable="event-title" text-case="uppercase"/>
+                </if>
+                <else>
+                  <text variable="event" text-case="uppercase"/>
+                </else>
+              </choose>
+              <date variable="event-date">
+                <date-part name="year"/>
+              </date>
+            </group>
           </if>
           <else>
             <group delimiter=" ">
               <text variable="genre" text-case="capitalize-first"/>
               <text term="presented at"/>
-              <text variable="event"/>
+              <text macro="event-name"/>
             </group>
           </else>
         </choose>
@@ -612,6 +634,19 @@ em caixa alta. Utiliza-se antes do nome da conferencia a expressao "In". Segundo
             <!--Data-->
           </group>
         </else-if>
+        <else-if type="speech">
+          <group delimiter=". " suffix=".">
+            <text macro="author"/>
+            <text macro="title"/>
+            <group delimiter=", ">
+              <text macro="event-name"/>
+              <text variable="event-place"/>
+              <text macro="issued"/>
+            </group>
+            <text variable="genre" prefix="(" suffix=")"/>
+            <text macro="access"/>
+          </group>
+        </else-if>
         <!--Trabalho em anais de evento-->
         <else-if type="paper-conference">
           <text macro="author" suffix=". "/>
@@ -632,12 +667,14 @@ em caixa alta. Utiliza-se antes do nome da conferencia a expressao "In". Segundo
             <text macro="event"/>
             <!--Nome do evento, conferencia-->
           </group>
-          <text variable="publisher-place" suffix=": "/>
-          <!--Local-->
-          <text variable="publisher" suffix=", "/>
-          <!--Editor-->
-          <text macro="issued" suffix=". "/>
-          <!--Data-->
+          <group delimiter=", " suffix=". ">
+            <group delimiter=": ">
+              <text variable="publisher-place"/>
+              <text variable="publisher"/>
+            </group>
+            <text macro="issued"/>
+          </group>
+          <text variable="volume" prefix="v. " suffix=". "/>
           <text macro="access"/>
           <!--URL, data do acesso-->
         </else-if>
