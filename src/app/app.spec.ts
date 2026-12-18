@@ -24,6 +24,26 @@ describe('App', () => {
     expect(page.querySelectorAll('.page-link-row')).toHaveLength(3);
   });
 
+  it('shows the not found page at an unknown URL and links back to the home page', async () => {
+    const fixture = TestBed.createComponent(App);
+    fixture.detectChanges();
+    const router = TestBed.inject(Router);
+
+    await router.navigateByUrl('/pagina-inexistente');
+    await fixture.whenStable();
+    fixture.detectChanges();
+
+    const page = fixture.nativeElement as HTMLElement;
+    const homeLink = page.querySelector<HTMLAnchorElement>('main a[href="/"]');
+    expect(router.url).toBe('/pagina-inexistente');
+    expect(page.querySelector('main h1')?.textContent).toBe('Página não encontrada');
+    expect(homeLink?.textContent).toContain('Voltar ao início');
+
+    homeLink?.click();
+    await fixture.whenStable();
+    expect(router.url).toBe('/');
+  });
+
   it('loads academic works and minicourses on their own routes', async () => {
     const fixture = TestBed.createComponent(App);
     fixture.detectChanges();

@@ -10,5 +10,9 @@ export const routes: Routes = [
   { path: 'pesquisa', redirectTo: 'trabalhos', pathMatch: 'full' },
   { path: 'materiais', redirectTo: 'minicursos', pathMatch: 'full' },
   { path: 'ferramentas', redirectTo: 'trabalhos', pathMatch: 'full' },
-  { path: '**', redirectTo: '' },
+  {
+    path: '**',
+    loadComponent: () =>
+      import('./pages/not-found-page/not-found-page').then((module) => module.NotFoundPage),
+  },
 ];
