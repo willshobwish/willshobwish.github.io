@@ -3,11 +3,12 @@ import { RouterLink } from '@angular/router';
 import { AboutSection } from '../../components/about-section/about-section';
 import { ContactSection } from '../../components/contact-section/contact-section';
 import { HeroSection } from '../../components/hero-section/hero-section';
+import { LinkIcon } from '../../components/link-icon/link-icon';
 import { SectionHeading } from '../../components/section-heading/section-heading';
 
 @Component({
   selector: 'app-home-page',
-  imports: [AboutSection, ContactSection, HeroSection, RouterLink, SectionHeading],
+  imports: [AboutSection, ContactSection, HeroSection, RouterLink, SectionHeading, LinkIcon],
   template: `
     <app-hero-section />
     <app-about-section />
@@ -22,7 +23,7 @@ import { SectionHeading } from '../../components/section-heading/section-heading
           <a class="page-link-row" [routerLink]="item.path">
             <span class="text-xl font-semibold tracking-tight text-ink md:text-2xl">{{ item.title }}</span>
             <span class="text-muted">{{ item.description }}</span>
-            <span class="text-accent" aria-hidden="true">↗</span>
+            <span class="text-accent"><app-link-icon name="forward" /></span>
           </a>
         }
       </div>

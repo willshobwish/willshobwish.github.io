@@ -1,4 +1,5 @@
 import { computed, Component, signal } from '@angular/core';
+import { LinkIcon } from '../../components/link-icon/link-icon';
 import { SectionHeading } from '../../components/section-heading/section-heading';
 import { PackageGroup, packageLicenses } from '../../data/package-licenses';
 
@@ -10,7 +11,7 @@ const groupLabels: { key: PackageGroup; title: string; description: string }[] =
 
 @Component({
   selector: 'app-licenses-page',
-  imports: [SectionHeading],
+  imports: [SectionHeading, LinkIcon],
   template: `
     <section class="shell section-space">
       <app-section-heading
@@ -53,11 +54,11 @@ const groupLabels: { key: PackageGroup; title: string; description: string }[] =
               @for (item of section.items; track item.name + '@' + item.version) {
                 <li class="license-row">
                   <a class="license-package" [href]="packageUrl(item.name, item.version)" target="_blank" rel="noopener noreferrer">
-                    {{ item.name }} <span aria-hidden="true">↗</span>
+                    <app-link-icon name="package" /> {{ item.name }}
                   </a>
                   <span class="license-version">{{ item.version }}</span>
                   @if (licenseUrl(item.license); as url) {
-                    <a class="license-id" [href]="url" target="_blank" rel="noopener noreferrer">{{ item.license }} <span aria-hidden="true">↗</span></a>
+                    <a class="license-id" [href]="url" target="_blank" rel="noopener noreferrer"><app-link-icon name="license" /> {{ item.license }}</a>
                   } @else {
                     <span class="license-id">{{ item.license }}</span>
                   }
@@ -78,18 +79,18 @@ const groupLabels: { key: PackageGroup; title: string; description: string }[] =
         <ul class="license-list mt-6">
           <li class="license-asset-row">
             <span>Folha de estilos e fontes do KaTeX</span>
-            <a class="license-id" href="/katex/LICENSE">Licença MIT ↗</a>
+            <a class="license-id" href="/katex/LICENSE"><app-link-icon name="license" /> Licença MIT</a>
           </li>
           <li class="license-asset-row">
             <span>Estilo de citação ABNT (CSL)</span>
-            <a class="license-id" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0 ↗</a>
+            <a class="license-id" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer"><app-link-icon name="license" /> CC BY-SA 3.0</a>
           </li>
           <li class="license-asset-row">
             <span>Localização CSL em português do Brasil</span>
-            <a class="license-id" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0 ↗</a>
+            <a class="license-id" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer"><app-link-icon name="license" /> CC BY-SA 3.0</a>
           </li>
         </ul>
-        <p class="tool-footnote mt-4">Os créditos de autoria dos arquivos CSL estão preservados em <a href="/csl/abnt.csl">abnt.csl</a> e <a href="/csl/locales-pt-BR.xml">locales-pt-BR.xml</a>.</p>
+        <p class="tool-footnote mt-4">Os créditos de autoria dos arquivos CSL estão preservados em <a href="/csl/abnt.csl"><app-link-icon name="document" /> abnt.csl</a> e <a href="/csl/locales-pt-BR.xml"><app-link-icon name="document" /> locales-pt-BR.xml</a>.</p>
       </section>
     </section>
   `,

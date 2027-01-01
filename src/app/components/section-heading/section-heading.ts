@@ -1,7 +1,9 @@
 import { Component, input } from '@angular/core';
+import { LinkIcon, type LinkIconName } from '../link-icon/link-icon';
 
 @Component({
   selector: 'app-section-heading',
+  imports: [LinkIcon],
   template: `
     <div class="section-heading">
       <div>
@@ -16,7 +18,7 @@ import { Component, input } from '@angular/core';
         <p>{{ description() }}</p>
         @if (linkUrl()) {
           <a class="text-link mt-4 inline-flex" [href]="linkUrl()" target="_blank" rel="noopener noreferrer">
-            {{ linkLabel() }} <span aria-hidden="true">↗</span>
+            <app-link-icon [name]="linkIcon()" /> {{ linkLabel() }}
           </a>
         }
       </div>
@@ -29,5 +31,6 @@ export class SectionHeading {
   readonly description = input.required<string>();
   readonly headingLevel = input<1 | 2>(2);
   readonly linkLabel = input<string>();
+  readonly linkIcon = input<LinkIconName>('external');
   readonly linkUrl = input<string>();
 }

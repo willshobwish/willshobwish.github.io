@@ -1,6 +1,9 @@
+import type { LinkIconName } from '../components/link-icon/link-icon';
+
 export interface ExternalLink {
   label: string;
   url: string;
+  icon: LinkIconName;
 }
 
 interface Proceedings {
@@ -218,18 +221,18 @@ export const resources: Resource[] = [
     eyebrow: 'Minicurso · SECOMPP', title: 'Introdução ao LaTeX',
     summary: 'Primeiros passos com LaTeX e biblatex para a escrita acadêmica em Ciência da Computação.',
     links: [
-      { label: 'Ver repositório', url: 'https://github.com/willshobwish/course-secompp-latex' },
-      { label: 'Acessar materiais', url: 'https://drive.google.com/drive/folders/1seCvk9jt43KGnZhxuGWHIp3B_tUcECnh' },
+      { label: 'Ver repositório', url: 'https://github.com/willshobwish/course-secompp-latex', icon: 'github' },
+      { label: 'Acessar materiais', url: 'https://drive.google.com/drive/folders/1seCvk9jt43KGnZhxuGWHIp3B_tUcECnh', icon: 'drive' },
     ],
   },
   {
     eyebrow: 'Minicurso · SECOMPP', title: 'Introdução à impressão 3D',
     summary: 'Um percurso prático da obtenção do modelo tridimensional ao fatiamento e à impressão.',
-    links: [{ label: 'Acessar materiais', url: 'https://drive.google.com/drive/folders/1d9eahrz5r2wKdBADLyAwNc5qTz3RlKKT' }],
+    links: [{ label: 'Acessar materiais', url: 'https://drive.google.com/drive/folders/1d9eahrz5r2wKdBADLyAwNc5qTz3RlKKT', icon: 'drive' }],
   },
   {
     eyebrow: 'Material aberto', title: 'Modelos acadêmicos em LaTeX',
     summary: 'Templates para trabalhos acadêmicos, incluindo o modelo de TCC da FCT Unesp.',
-    links: [{ label: 'Explorar modelos', url: 'https://github.com/willshobwish/modelos-de-trabalho-latex' }],
+    links: [{ label: 'Explorar modelos', url: 'https://github.com/willshobwish/modelos-de-trabalho-latex', icon: 'github' }],
   },
 ];

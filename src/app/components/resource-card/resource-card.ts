@@ -1,10 +1,11 @@
 import { Component, input } from '@angular/core';
 import { Resource } from '../../data/portfolio-content';
 import { LatexText } from '../latex-text/latex-text';
+import { LinkIcon } from '../link-icon/link-icon';
 
 @Component({
   selector: 'app-resource-card',
-  imports: [LatexText],
+  imports: [LatexText, LinkIcon],
   styles: ':host { display: block; }',
   template: `
     <article class="list-row">
@@ -16,7 +17,7 @@ import { LatexText } from '../latex-text/latex-text';
       <div class="flex flex-col items-start gap-3">
         @for (link of resource().links; track link.url) {
           <a class="text-link" [href]="link.url" target="_blank" rel="noopener noreferrer">
-            {{ link.label }} <span aria-hidden="true">↗</span>
+            <app-link-icon [name]="link.icon" /> {{ link.label }}
           </a>
         }
       </div>

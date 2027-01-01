@@ -2,12 +2,13 @@ import { DatePipe } from '@angular/common';
 import { Component, input, signal } from '@angular/core';
 import { ResearchProject } from '../../data/portfolio-content';
 import { LatexText } from '../latex-text/latex-text';
+import { LinkIcon } from '../link-icon/link-icon';
 import { TagList } from '../tag-list/tag-list';
 import { WorkCitation } from '../work-citation/work-citation';
 
 @Component({
   selector: 'app-research-card',
-  imports: [DatePipe, LatexText, TagList, WorkCitation],
+  imports: [DatePipe, LatexText, TagList, WorkCitation, LinkIcon],
   styles: ':host { display: block; }',
   template: `
     <article class="research-item" [id]="project().id">
@@ -38,11 +39,11 @@ import { WorkCitation } from '../work-citation/work-citation';
         <div class="flex flex-col items-start gap-4">
           @if (project().proceedings?.publication?.pdfUrl; as pdfUrl) {
             <a class="text-link" [href]="pdfUrl" target="_blank" rel="noopener noreferrer"
-               [attr.aria-label]="'Ver PDF de ' + project().title">Ver PDF <span aria-hidden="true">↗</span></a>
+               [attr.aria-label]="'Ver PDF de ' + project().title"><app-link-icon name="document" /> Ver PDF</a>
           }
           @if (project().source; as source) {
             <a class="text-link" [href]="source" target="_blank" rel="noopener noreferrer"
-               [attr.aria-label]="'Ver cronograma da apresentação: ' + project().title">Ver cronograma <span aria-hidden="true">↗</span></a>
+               [attr.aria-label]="'Ver cronograma da apresentação: ' + project().title"><app-link-icon name="calendar" /> Ver cronograma</a>
           }
           <button class="text-link" type="button" [attr.aria-expanded]="expanded()"
                   [attr.aria-controls]="'citation-' + project().id" (click)="expanded.set(!expanded())">

@@ -31,6 +31,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .brand { color: var(--ink); font-size: .9rem; font-weight: 700; letter-spacing: -.02em; white-space: nowrap; }
 .header-contact { color: var(--ink); font-size: .85rem; font-weight: 600; white-space: nowrap; }
 .header-contact:hover { color: var(--accent); }
+.header-contact, footer a { display: inline-flex; align-items: center; gap: .4em; }
 .mobile-nav { display: flex; gap: 1.4rem; overflow-x: auto; padding-block: .4rem .8rem; font-size: .82rem; white-space: nowrap; scrollbar-width: none; }
 .mobile-nav::-webkit-scrollbar { display: none; }
 @media (min-width: 768px) { .mobile-nav { display: none; } }
@@ -52,6 +53,7 @@ section[id], .deferred-anchor { scroll-margin-top: 110px; }
 .section-intro { color: var(--muted); line-height: 1.75; padding-top: 1.9rem; }
 .text-link { display: inline-flex; align-items: center; gap: .45rem; color: var(--accent); border-bottom: 1px solid #a5b8a8; padding-bottom: .15rem; font-size: .86rem; font-weight: 700; white-space: nowrap; }
 .text-link:hover { color: var(--ink); border-color: var(--ink); }
+.contact-email { justify-self: start; white-space: normal; overflow-wrap: anywhere; }
 .topic-pill, .small-pill { display: inline-flex; color: var(--muted); font-size: .78rem; line-height: 1.2; }
 .topic-pill:not(:last-child)::after, .small-pill:not(:last-child)::after { content: '·'; margin-inline: .55rem .25rem; color: #a0a9a0; }
 .research-year { color: var(--muted); font-size: .9rem; font-weight: 700; }

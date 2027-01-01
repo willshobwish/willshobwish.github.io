@@ -1,11 +1,13 @@
 import { Component, input, OnInit, signal } from '@angular/core';
 import type { ResearchProject } from '../../data/portfolio-content';
 import type { BibliographyStyle } from '../../tools/bibliography-engine';
+import { LinkIcon } from '../link-icon/link-icon';
 
 type CitationFormat = BibliographyStyle | 'bibtex';
 
 @Component({
   selector: 'app-work-citation',
+  imports: [LinkIcon],
   template: `
     <div class="citation-box" [attr.aria-label]="'Como citar: ' + project().title">
       <div class="citation-controls">
@@ -36,7 +38,7 @@ type CitationFormat = BibliographyStyle | 'bibtex';
       @if (format() !== 'bibtex') {
         <p class="tool-footnote mt-4">
           @if (format() === 'abnt') { Confira o estilo exigido pela sua instituição. }
-          Estilo CSL do projeto <a href="https://citationstyles.org/" target="_blank" rel="noopener noreferrer">Citation Style Language</a>.
+          Estilo CSL do projeto <a href="https://citationstyles.org/" target="_blank" rel="noopener noreferrer">Citation Style Language <app-link-icon name="external" /></a>.
         </p>
       }
     </div>

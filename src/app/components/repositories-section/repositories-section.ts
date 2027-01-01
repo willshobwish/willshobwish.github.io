@@ -15,6 +15,7 @@ import { SectionHeading } from '../section-heading/section-heading';
           title="Código aberto"
           description="Repositórios selecionados pelo uso, colaboração e relevância entre os projetos que mantenho."
           linkLabel="Todos os repositórios"
+          linkIcon="github"
           linkUrl="https://github.com/willshobwish?tab=repositories"
         />
         <div class="mt-11 border-t border-line">

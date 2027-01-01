@@ -1,11 +1,12 @@
 import { Component, input } from '@angular/core';
 import { Repository } from '../../data/portfolio-content';
 import { LatexText } from '../latex-text/latex-text';
+import { LinkIcon } from '../link-icon/link-icon';
 import { TagList } from '../tag-list/tag-list';
 
 @Component({
   selector: 'app-repository-card',
-  imports: [LatexText, TagList],
+  imports: [LatexText, TagList, LinkIcon],
   styles: ':host { display: block; }',
   template: `
     <article class="list-row">
@@ -19,7 +20,7 @@ import { TagList } from '../tag-list/tag-list';
       </div>
       <a class="text-link self-start" [href]="repository().url" target="_blank" rel="noopener noreferrer"
          [attr.aria-label]="'Abrir repositório ' + repository().name">
-        Repositório <span aria-hidden="true">↗</span>
+        <app-link-icon name="github" /> Repositório
       </a>
     </article>
   `,
