@@ -1,0 +1,60 @@
+name: Atualizar dependências
+
+on:
+  schedule:
+    - cron: '23 9 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-dependencies
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: dev
+          persist-credentials: false
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '26'
+          package-manager-cache: false
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.4.5'
+
+      - name: Atualizar dependências e inventário de licenças
+        run: |
+          bun update --lockfile-only
+          npm update --package-lock-only --ignore-scripts --no-audit --no-fund
+          npm run licenses:update
+
+      - name: Validar build e testes
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+          npm test -- --watch=false
+          npm run test:tools
+
+      - name: Abrir ou atualizar pull request
+        uses: peter-evans/create-pull-request@v8
+        with:
+          base: dev
+          branch: automation/update-dependencies
+          delete-branch: true
+          add-paths: |
+            package.json
+            bun.lock
+            package-lock.json
+            src/app/data/package-licenses.ts
+          commit-message: 'chore: atualiza dependências'
+          title: 'chore: atualiza dependências'
+          body: Atualização automática dos lockfiles do Bun e do npm e do inventário de licenças. Build e testes passaram.

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fafaf7" />
+    <meta name="robots" content="noindex" />
+    <title>404 · Página não encontrada | Willian Murayama</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      :root {
+        color: #202520;
+        background: #fafaf7;
+        font-family: Arial, Helvetica, sans-serif;
+        --accent: #426550;
+        --muted: #59615c;
+        --line: #d9ded8;
+      }
+
+      body {
+        margin: 0;
+      }
+
+      .shell {
+        width: min(100% - 3rem, 1120px);
+        margin-inline: auto;
+      }
+
+      header {
+        border-bottom: 1px solid var(--line);
+        padding-block: 1.25rem;
+      }
+
+      .brand {
+        color: inherit;
+        font-size: 0.9rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        text-decoration: none;
+      }
+
+      main {
+        padding-block: clamp(4.5rem, 10vw, 9rem);
+      }
+
+      .status {
+        margin: 0;
+        color: var(--accent);
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.07em;
+      }
+
+      h1 {
+        margin-block: 1rem;
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: clamp(2.6rem, 6vw, 5.5rem);
+        font-weight: 400;
+        letter-spacing: -0.05em;
+        line-height: 1.08;
+      }
+
+      .description {
+        margin: 0 0 1.75rem;
+        color: var(--muted);
+        line-height: 1.75;
+      }
+
+      .home-link {
+        display: inline-flex;
+        gap: 0.45rem;
+        border-bottom: 1px solid #a5b8a8;
+        padding-bottom: 0.15rem;
+        color: var(--accent);
+        font-size: 0.86rem;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      a:hover {
+        color: #202520;
+        text-decoration: underline;
+        text-underline-offset: 0.2em;
+      }
+
+      a:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 4px;
+      }
+
+      @media (max-width: 767px) {
+        .shell {
+          width: calc(100% - 2rem);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="shell">
+        <a class="brand" href="/" aria-label="Willian Murayama, início">Willian Murayama</a>
+      </div>
+    </header>
+
+    <main class="shell">
+      <p class="status">Erro 404</p>
+      <h1>Página não encontrada</h1>
+      <p class="description">O endereço pode ter mudado ou a página pode ter sido removida.</p>
+      <a class="home-link" href="/"><span aria-hidden="true">←</span> Voltar ao início</a>
+    </main>
+  </body>
+</html>

@@ -3,7 +3,7 @@
   "compatibility_date": "2026-12-15",
   "assets": {
     "directory": "./dist/willshobwish.github.io/browser",
-    "not_found_handling": "single-page-application"
+    "not_found_handling": "404-page"
   },
   "previews": {}
 }

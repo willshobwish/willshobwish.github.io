@@ -1,0 +1,15 @@
+# Serve o index.html no acesso direto às rotas do Angular.
+/trabalhos / 200
+/trabalhos/ /trabalhos 308
+/projetos / 200
+/projetos/ /projetos 308
+/minicursos / 200
+/minicursos/ /minicursos 308
+/licencas / 200
+/licencas/ /licencas 308
+/pesquisa / 200
+/pesquisa/ /pesquisa 308
+/materiais / 200
+/materiais/ /materiais 308
+/ferramentas / 200
+/ferramentas/ /ferramentas 308
